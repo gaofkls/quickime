@@ -58,7 +58,7 @@
 
 ### 1. 安装
 
-从 [Releases 页面](../../releases) 下载最新的 `quickime.apk`，传到安卓手机上安装。系统会提示「允许安装未知来源应用」，按提示放行即可。
+从 [Releases 页面](https://github.com/gaofkls/quickime/releases) 下载最新的 `quickime.apk`，传到安卓手机上安装。系统会提示「允许安装未知来源应用」，按提示放行即可。
 
 ### 2. 添加你的常用短语
 
