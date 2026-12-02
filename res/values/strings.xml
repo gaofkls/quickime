@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">快输输入法</string>
+    <string name="ime_name">快输输入法</string>
+    <string name="settings_name">快输输入法 · 短语设置</string>
+    <string name="ime_subtype_zh">中文拼音</string>
+</resources>
